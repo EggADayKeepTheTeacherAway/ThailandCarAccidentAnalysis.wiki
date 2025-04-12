@@ -24,4 +24,4 @@ ThailandCarAccidentAnalysis is a project that aims to predict the possibility of
 reference [link](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/)
 
 ## Branch Naming
- - Starts with `feat:` or `fix:` to determine whether the branch is a new feature or bug fixing. Then, it is followed by meaningful words that can determine the branch feature or fix.
+ - Starts with `feat-` or `fix-` to determine whether the branch is a new feature or bug fixing. Then, it is followed by meaningful words that can determine the branch feature or fix.
