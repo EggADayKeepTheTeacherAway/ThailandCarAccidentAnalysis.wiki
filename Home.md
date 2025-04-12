@@ -20,6 +20,7 @@ ThailandCarAccidentAnalysis is a project that aims to predict the possibility of
  - ci: – continuous integration related
  - build: – changes that affect the build system or external dependencies
  - revert: – reverts a previous commit
+
 reference [link](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/)
 
 ## Branch Naming
