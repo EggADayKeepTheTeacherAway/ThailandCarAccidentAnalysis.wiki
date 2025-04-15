@@ -1,1 +1,16 @@
-Yes
+## API Endpoints
+- User request `/accidents/{year}` endpoint.
+  - **[API_DATA_1]** Returns valid data when called for a valid year.
+  - **[API_DATA_2]** Returns an error/invalid message when called invalid year (below 2012 or above 2025).
+- User request `/accidents/{year}/summary` endpoint.
+  - **[API_DATA_3]** Returns a valid summary of the accident that year when called for a valid year.
+  - **[API_DATA_4]** Returns default value when called invalid year.
+- User request `/predict/accident` endpoint.
+  - **[API_PREDICT_1]** Returns prediction of accident occurrence with valid attributes.
+- User request `/predict/injuries` endpoint.
+  - **[API_PREDICT_2]** Returns prediction of accident occurrence with valid attributes.
+
+## Frontend Components
+### Dashboard page
+- **[UI_DASHBOARD_1]** Verify that the user can navigate and see the dataframe inside the data tab.
+- TODO
