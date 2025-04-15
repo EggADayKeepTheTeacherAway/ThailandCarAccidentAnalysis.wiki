@@ -14,9 +14,9 @@ All the functional tests are in the scope.
   - `/accidents/{year}/summary` Returns a summary of the accidents that occurred in each year, containing the first accident and the last accident, each having attributes 
   - `/accidents/predict` Predict the estimated percentage of whether the accident is likely to occur or not. If the accident occurrence rate is more than 50%, the API will also predict the number of injuries.
 - Frontend Component Tests
-  - Graph components
-  - Tabs components
-  - Sidebar component
+  - Tabs components: To ensure user ability to use the tab component.
+  - Graph components: To ensure that the graph components are shown.
+  - Sidebar component: To ensure user ability to navigate through pages.
 ### Out Of Scope
 All of the Non-functional tests are not in the scope
 - Security Testing
