@@ -22,5 +22,3 @@ All of the Non-functional tests are not in the scope
 - Security Testing
 - Stress Testing
 - etc.
-
-[[Test cases]]
