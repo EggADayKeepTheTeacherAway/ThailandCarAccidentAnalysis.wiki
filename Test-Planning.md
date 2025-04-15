@@ -12,7 +12,8 @@ All the functional tests are in the scope.
 - API Endpoints Tests
   - `/accidents/{year}` Returns a filtered accident data in JSON format.
   - `/accidents/{year}/summary` Returns a summary of the accidents that occurred in each year, containing the year, total accidents, total death, total injuries, and the first and last accidents of that year.
-  - `/accidents/predict` Predict the estimated percentage of whether the accident is likely to occur or not. If the accident occurrence rate is more than 50%, the API will also predict the number of injuries.
+  - `/predict/accident` Predict the estimated percentage of the accident occurrence.
+  - `/predict/injuries` Predict the number of injuries likely to occur in that area.
 - Frontend Component Tests
   - Tabs components: To ensure the user can use the tab component.
   - Graph components: To ensure that the graph components are shown.
