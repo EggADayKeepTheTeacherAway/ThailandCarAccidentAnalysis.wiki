@@ -11,7 +11,7 @@
   - **[API_PREDICT_2]** Returns prediction of accident occurrence with valid attributes.
 
 ## Frontend Components
-### App page
+### Home page
 - **[UI_APP_1]** Verify that the user can navigate through pages.
 ### Dashboard page
 - **[UI_DASHBOARD_1]** Verify that the user can navigate and see the dataframe inside the data tab.
