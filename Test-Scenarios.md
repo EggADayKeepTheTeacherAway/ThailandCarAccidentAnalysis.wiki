@@ -14,8 +14,7 @@
 ### Home page
 - **[UI_APP_1]** Verify that the user can navigate through pages.
 ### Dashboard page
-- **[UI_DASHBOARD_1]** Verify that the user can navigate and see the dataframe inside the data tab.
-- **[UI_DASHBOARD_2]** Verify that the data changes when the user changes the year.
-- **[UI_DASHBOARD_3]** Verify that the user can navigate and see the graph tab and select different attributes for the bar graph.
-- **[UI_DASHBOARD_4]** Verify that the user can navigate to the map tab and choose between 2D and 3D map.
-- **[UI_DASHBOARD_5]** Verify that the summary tab appears.
+- **[UI_DASHBOARD_1]** Verify that the user can navigate and see the dataframe inside the data tab and the data changes when the user changes the year.
+- **[UI_DASHBOARD_2]** Verify that the user can navigate and see the graph tab and select different attributes for the bar graph.
+- **[UI_DASHBOARD_3]** Verify that the user can navigate to the map tab and choose between 2D and 3D map.
+- **[UI_DASHBOARD_4]** Verify that the summary tab appears.
