@@ -8,8 +8,6 @@
   - **[API_DATA_4]** Returns an error/invalid message when called with an invalid year.
 - User request `/predict/accident` endpoint.
   - **[API_PREDICT_1]** Returns prediction of accident occurrence with valid attributes.
-- User request `/predict/injuries` endpoint.
-  - **[API_PREDICT_2]** Returns prediction of accident occurrence with valid attributes.
 
 ## Frontend Components
 ### Home page
